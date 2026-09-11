@@ -10,3 +10,8 @@ The image below shows an example conversation in the Anthropic Claude desktop ap
 
 <img width="703" height="760" alt="image" src="https://github.com/user-attachments/assets/a2d59bfb-8a6d-47d0-8d6a-cd5205d89dd5" />
 
+---
+
+Additional information about this application can be found in the SEMANTiCS 2026 demo paper:
+
+U.Bojārs, L.Lāce, M.Grasmanis and K.Čerāns. [Agentic exploration of knowledge graph data schemas](https://viziquer.lumii.lv/papers/2026_SemanticsDemo_AgenticDSS.pdf) (preprint).
