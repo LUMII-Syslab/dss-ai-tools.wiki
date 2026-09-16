@@ -4,6 +4,8 @@ This application, consisting of an API, an MCP server and an LLM skill, lets you
 
 It is part of the project ["What is in Your Knowledge Graph?"](https://viziquer.lumii.lv/projects/lzp_2024/).
 
+E-mail: uldis.bojars@lumii.lv
+
 ---
 
 SEMANTiCS 2026 demo video: [Agentic exploration of knowledge graph data schemas](https://www.youtube.com/watch?v=y8K_WSaH-jY)
