@@ -8,8 +8,6 @@ It is part of the project ["What is in Your Knowledge Graph?"](https://viziquer.
 
 SEMANTiCS 2026 demo video: [Agentic exploration of knowledge graph data schemas](https://www.youtube.com/watch?v=y8K_WSaH-jY)
 
-Project: [What is in Your Knowledge Graph?](https://viziquer.lumii.lv/projects/lzp_2024/)
-
 ---
 
 The Data Shape Server that this application is based on contains information about data schemas of more than 200 SPARQL endpoints. Users can also run [their own DSS instance](https://github.com/LUMII-Syslab/data-shape-server) (e.g. with information on company's internal SPARQL endpoints) and interact with it using this application.
